@@ -1,0 +1,9 @@
+{
+  "monitors": [
+    {
+      "name": "Example — public site (connectivity test)",
+      "url": "https://www.example.com",
+      "interval": 120
+    }
+  ]
+}

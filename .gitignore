@@ -1,0 +1,20 @@
+# Secrets & local data — never commit
+.env
+secret.key
+encryption.key
+uptime.db
+uptime.db-wal
+uptime.db-shm
+*.db
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Private keys
+*.pem
